@@ -1,0 +1,25 @@
+{
+  "name": "moots",
+  "version": "1.0.0",
+  "description": "See who doesn't follow you back on Instagram, using your data export",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run build.ts --serve",
+    "build": "bun run build.ts",
+    "test": "bun test tests/unit.test.ts",
+    "e2e": "bun run tests/e2e.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/gabarito": "^6.0.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "preact-render-to-string": "^6.8.4",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2"
+  }
+}
