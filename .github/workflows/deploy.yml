@@ -19,6 +19,8 @@ jobs:
           bun-version: 1.4.5
       - run: bun install --frozen-lockfile
       - run: bun run typecheck
+      # the tests make sample zips with bsdtar
+      - run: sudo apt-get update -q && sudo apt-get install -yq libarchive-tools
       - run: bun run test
       - run: bun run build
       - uses: actions/upload-pages-artifact@v5

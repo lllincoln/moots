@@ -19,7 +19,7 @@ bun install
 bun run dev
 ```
 
-`bun run build` puts the site in `dist/`. `bun run test` is quick. `bun run e2e` clicks through the whole site in Chromium and Firefox, takes about a minute and needs `bsdtar`. If your browsers aren't in `/usr/bin`, set `CHROME` and `FIREFOX`.
+`bun run build` puts the site in `dist/`. `bun run test` is quick. `bun run e2e` clicks through the whole site in Chromium and Firefox, and takes about a minute. Both need `bsdtar` to make sample zips. If your browsers aren't in `/usr/bin`, set `CHROME` and `FIREFOX`.
 
 If you host your own copy, change `url` and `analytics` in `src/site.ts` first, or your visits end up in my stats.
 
