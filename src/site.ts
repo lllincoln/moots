@@ -3,6 +3,7 @@ export const SITE = {
   name: "moots",
   url: "https://moots.labs.lincolnmaxwell.com",
   analytics: "d0aa1a94c8d84f0daf38c6d5f0bebb12",
+  repo: "https://github.com/lllincoln/moots",
   title: "Who's not following you back?",
 };
 

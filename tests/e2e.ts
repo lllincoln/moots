@@ -102,6 +102,7 @@ const SCENES: Scene[] = [
   }, { size: [320, 640], ua: "Mozilla/5.0 (iPhone; CPU iPhone OS 26_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Instagram 400.0.0.0" }],
   ["moving between pages", async (p, site, check) => {
     const at = () => p.evaluate(() => location.pathname + location.hash), h1 = () => p.$eval(".words h2, h1", (h) => (h as HTMLElement).innerText.replace(/\s+/g, " "));
+    check("the footer links to the code", await p.evaluate(() => (document.querySelector(".foot a") as HTMLAnchorElement).href === "https://github.com/lllincoln/moots"));
     check("home is one full screen", await p.evaluate(() => document.querySelector(".faq")!.getBoundingClientRect().top >= innerHeight));
     await click(p, /^See who's not/); await Bun.sleep(300); check("the main button opens the guide", (await at()) === "/download-instagram-followers/" && (await h1()) === "Open the export page");
     check("the guide fits without scrolling", await p.evaluate(() => document.querySelector(".stage")!.getBoundingClientRect().bottom <= innerHeight + 1));

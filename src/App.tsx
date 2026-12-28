@@ -134,7 +134,7 @@ function Home({ toHow, demo }: { toHow: Link; demo: () => void }) {
         <div class="cta"><a class="btn big" {...toHow}>See who's not</a><button type="button" class="btn big quiet" onClick={demo}>See an example</button></div>
       </section>
       <Faq />
-      <footer class="foot"><span>{N} isn't made by or connected to Instagram or Meta.</span></footer>
+      <footer class="foot"><span>{N} isn't made by or connected to Instagram or Meta.</span><a href={SITE.repo} target="_blank" rel="noopener noreferrer">Code on GitHub</a></footer>
     </main>
   );
 }
